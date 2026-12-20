@@ -1,4 +1,4 @@
 {
- "payload": "{\"channel\":\"cmod\",\"version\":21,\"zip\":\"https://raw.githubusercontent.com/fanculo2317-maker/cmod-aggiornamenti/main/cmod-v21.zip\",\"sha256\":\"72b5d11bf17f8e3e53cb569b295f4e0107d7eed754665ccc591b835fc3cb02d5\",\"date\":\"2026-12-20T15:39:17.265Z\"}",
- "sig": "izCb91pYpX+KJQg4Ae/tom7WdoM96n+lIeFiYmDzuEcoaXL3rYuMufW/2AbBzSt2vv/addzjsCwsXla+5EEuiA=="
+ "payload": "{\"channel\":\"cmod\",\"version\":22,\"zip\":\"https://raw.githubusercontent.com/fanculo2317-maker/cmod-aggiornamenti/main/cmod-v22.zip\",\"sha256\":\"dda06df1e773953eced945eac4b891d11d050979339d57f2f82e0d1302deb40c\",\"date\":\"2026-12-20T15:53:42.895Z\"}",
+ "sig": "i/TDSj01dpO3KMA+k6SbEYhWc5dwkmwcE4gjXH/t8NCMzAMu5xM8qSwpJP6Y/s18X50HmNf1NXW4XlPq1hUT4w=="
 }
